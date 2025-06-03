@@ -1,0 +1,942 @@
+body{
+    background-color: ghostwhite;
+}
+header{
+    padding: 50px;
+}
+.logo{
+    margin-left: 150px;
+    margin-top: -30px;
+}
+.nav{
+    position: static; 
+    margin-top: -70px;
+}
+.nav ul{
+    margin-left: 280px;
+    margin-top: -8.5%;
+}
+.nav ul li{
+    float: left;
+    padding: 10px;
+    list-style: none;
+}
+
+a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: black;
+}
+.active a{
+    color: white;
+}
+.firstsec{
+    background-image: linear-gradient(135deg, orange 5%, gray);
+}
+.sec{
+    margin-top: -10px;
+    /* margin-top: 50px; */
+    background-image: url('../images/ict.png');
+    height: 1000px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 1;
+}
+.overlay{
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 128, 128, 0.658);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.div{
+    width: 100%;
+}
+.wel{
+    font-size: 100px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    text-align: center;
+    color: rgb(51, 47, 47);
+    margin-top: 50%;
+    margin-left: 2%;
+}
+.div p{
+    margin-top: -5%;
+    color: white;
+    width: 100%;
+    font-weight: lighter;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: -7%;
+}
+
+h1{
+    color: rgb(88, 64, 17);
+    font-family: cursive;
+    font-size: 35px;
+    margin-left: 100px;
+}
+
+.f-s .free{
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, 
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 80%;
+    margin-left: 10%;
+    color: rgba(0, 0, 0, 0.432);
+}
+.f-s .dash{
+    border: 3px solid rgb(88, 64, 17);
+    margin-left: 38%;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    width: 20%;
+}
+
+.s-s{
+    background-color: rgba(128, 128, 128, 0.062);
+}
+.s-s h1{
+    font-size: 35px;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+.s-s .Lorem{
+    font-size: 23px;
+    width: 25%;
+    margin-left: 100px;
+    color: rgba(0, 0, 0, 0.76);
+}
+.s-s .images{
+    margin-top: 90px;
+    margin-left: 105px;
+}  
+.s-s .images .phone{
+    margin-top: 80px;
+} 
+.s-s .images .message{
+    margin-top: 40px;
+}
+.s-s ul{
+    margin-top: -230px;
+    margin-left: 100px;
+}
+.s-s ul li{
+    list-style-type: none;
+    padding-bottom: 80px;
+    margin-top: -40px;
+    width: 23%;
+}
+.s-s form{
+    margin-top: -40%;
+    margin-left: 33%;
+    background-color: wheat;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-bottom: 30px;
+    width: 26.5%;
+}
+.s-s form input{
+    padding-bottom: 10px;
+    width: 90%;
+    border: 2px solid gray;
+}
+.s-s form .font{
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.s-s form textarea{
+    border: 2px solid gray;
+}
+.s-s form #font{
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.s-s form button{
+    width: 95%;
+    height: 50px;
+    border: 0px;
+    border-radius: 50px;
+    background-color:  rgb(100, 97, 97);
+    color: white;
+    cursor: pointer;
+}
+.s-s .rigt{
+    background-image: url(../images/map.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 30%;
+    height: 500px;
+    margin-top: -37%;
+    margin-bottom: 3%;
+    margin-left: 67%;
+}
+.s-s .rigt p{
+    font-size: 16px;
+}
+.s-s .rigt .up{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    background-color: white;
+    width: 210px;
+    padding-bottom: 2px;
+    padding-top: 5px;
+    padding-left: 15px;
+    margin-left: 10px;
+    margin-left: 20px;
+    margin-top: -5px;
+    box-shadow: 0 0 5px 3px black;
+    box-sizing: border-box;
+}
+.s-s .rigt .down{
+    color: rgb(5, 75, 5);
+    font-weight: lighter;
+    font-size: 16px;
+}
+.s-s .rigt .plus{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 80%;
+    margin-left: 86%;
+    width: 10%;
+    height: 10%;
+    /* font-weight: bolder; */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: white;
+}
+.s-s .rigt .minus{
+    font-size: 80px;
+    text-align: center;
+    margin-top: -5%;
+    margin-left: 86%;
+    width: 10%;
+    height: 12%;
+    padding-bottom: 10px;
+    padding-top: -10px;
+    background-color: white;
+}
+.s-s .rigt .blue{
+    font-size: 22px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    margin-top: -60px;
+    /* margin-left: 30px; */
+    text-align: center;
+    color: blue;
+}
+.s-s .rigt .red{
+    color: red;
+}
+.s-s .rigt .yellow{
+    color: yellow;
+}
+.s-s .rigt .green{
+    color: green;
+}
+.s-s .rigt img{
+    margin-top: -40px;
+    margin-left: 20px;
+    /* box-shadow: 0 0 5px 3px white; */
+    box-sizing: border-box;
+    border: 2px solid white;
+}
+.s-s .rigt nav{
+    margin-left: 81px;
+}
+.s-s .rigt i{
+    font-style: initial;
+    font-size: 16px;
+    background-color:  rgb(100, 97, 97);
+    color: black;
+    padding: 3px;
+    padding-left: 10px;
+}
+
+.t-s{
+    background-color: white;
+}
+.t-s .headed p{
+    font-size: 30px;
+    width: 60%;
+    margin-left: 15%;
+}
+.t-s .headed .dash{
+    border: 3px solid rgb(88, 64, 17);
+    margin-left: 25%;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    width: 20%;
+}
+.t-s h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    color: gray;
+    margin-top: 60px;
+    margin-left: 130px;
+}
+.t-s .left{
+    margin-top: -30px;
+}
+.t-s .left .first{
+    margin-left: 160px;
+    padding-top: 50px;
+}
+.t-s .left .first img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+}
+.t-s .left .left-right{
+    margin-left: 130px;
+    margin-top: -130px;
+}
+.t-s .left .left-right h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.t-s .left .left-right p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bolder;
+    margin-top: -30px;
+}
+.t-s .left .left-right .right-left{
+    margin-top: -10px;
+    margin-left: 18px;
+}
+.t-s .left .left-right .right-left .call{
+    margin-top: 20px;
+    margin-left: -20px;
+    width: 15px;
+    height: 15px;
+}
+.t-s .left .left-right .right-left .calls{
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+    margin-left: -20px;
+}
+.t-s .left .left-right .no{
+    margin-top: -55px;
+    margin-left: 20px;
+    padding-top: 10px;
+    color: blue;
+    text-decoration: underline;
+}
+.t-s .left .left-right .site{
+    margin-left: 20px;
+    margin-top: 3px;
+}
+.t-s .right{
+    margin-top: -477px;
+    margin-left: 500px;
+    margin-bottom: 50px;
+}
+.t-s .right .second{
+    margin-left: 160px;
+    padding-top: 50px;
+}
+.t-s .right .second img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+}
+.t-s .right .left-right{
+    margin-left: 130px;
+    margin-top: -130px;
+}
+.t-s .right .left-right h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.t-s .right .left-right p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bolder;
+    margin-top: -30px;
+}
+.t-s .right .left-right .right-left{
+    margin-top: -10px;
+    margin-left: 18px;
+}
+.t-s .right .left-right .right-left .call{
+    margin-top: 20px;
+    margin-left: -20px;
+    width: 15px;
+    height: 15px;
+}
+.t-s .right .left-right .right-left .calls{
+    width: 20px;
+    height: 20px;
+    margin-top: 5px;
+    margin-left: -20px;
+}
+.t-s .right .left-right .no{
+    margin-top: -55px;
+    margin-left: 20px;
+    padding-top: 10px;
+    color: blue;
+    text-decoration: underline;
+}
+.t-s .right .left-right .site{
+    margin-left: 20px;
+    margin-top: 3px;
+}
+
+.fo-s{
+    background-image: linear-gradient(135deg, orange 5%, gray);
+}
+.fo-s .sec{
+    margin-top: 100px;
+    background-image: url('../images/ict2.png');
+    height: 750px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: 1;
+
+}
+.fo-s .sec .overlay{
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 128, 128, 0.678);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.fo-s .sec .overlay header{
+    font-size: 70PX;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+.fo-s .sec .overlay .div p{
+    font-size: 25px;
+    width: 45%;
+    margin-left: 27%;
+    margin-top: -3%;
+    color: white;
+}
+.fo-s .sec .overlay .carding{
+    margin-top: 100px;
+    margin-left: 380px;
+}
+.fo-s .sec .overlay .carding .card{
+    float: left;
+    height: 60px;
+    width: 60px;
+    background-color: white;
+    border-radius: 60px;
+    padding: 10px;
+    margin: 10px;  
+}
+.fo-s .sec .overlay .carding .social-media{
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+    margin-right: 5px;
+}
+.fo-s .sec .overlay .carding .social-media img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.Newsletter{
+    height: 550px;
+    margin-top: 50px;
+    background-color: wheat;
+}
+.Newsletter h2{
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: green;
+}
+.Newsletter .range{
+    font-size: 23px;
+    text-align: center;
+    margin-left: 20px;
+    width: 500px;
+}
+.Newsletter .dash7{
+    border: solid black;
+    width: 150px;
+    margin-left: 15%;
+}
+.Newsletter form{
+    margin-top: 0.5%;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-bottom: 30px;
+    width: 40%;
+}
+.Newsletter form input{
+    padding-bottom: 15px;
+    width: 90%;
+}
+.Newsletter form .font{
+    padding-top: 15px;
+    padding-left: 20px;
+}
+.Newsletter form button{
+    font-size: 20PX;
+    width: 95%;
+    height: 50px;
+    border: 0px;
+    border-radius: 50px;
+    background-color:  green;
+    color: white;
+    cursor: pointer;
+}
+.Newsletter .intellectual{
+    font-size: 55px;
+    margin-top: -33%;
+    width: 10%;
+    margin-left: 48%;
+}
+.Newsletter .get{
+    color: white;
+    width: 10%;
+    font-size: 40px;
+    margin-top: -30%;
+    margin-left: 80%;
+    text-align: center;
+}
+.Newsletter .squre4{
+    width: 400px;
+    height: 400px;
+    background-color:rgb(88, 64, 17);
+    margin-top: -20%;
+    margin-left: 68%;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+}
+.foot{
+    background-color: rgba(0, 128, 0, 0.945);
+}
+footer{
+    overflow: hidden;
+}
+.ggga{
+    color: rgb(202, 164, 94);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 30px;
+}
+.theschool{
+    color: wheat;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.IMG_9307{
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.IMG_9307 img{
+    padding: 20px;
+}
+.squre5{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 40px;
+    margin-top: -62px;
+    border: 30% solid black;
+}
+.squre6{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 115px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre7{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 187px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre8{
+    height: 50px;
+    width: 60px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 262px;
+    margin-top: -52px;
+    border: 30% solid black;
+}
+.connf{
+    color:  black;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 15%;
+    margin-left: 50p;
+}
+.offsa{
+    color: black;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+    margin-top: -30px;
+} 
+.number{
+
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.info{
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.oursection{
+    color: orange;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 65%;
+    margin-top: -36%;
+}
+.oursect{
+    color: ghostwhite;
+    font-size: 20px;
+    font-weight: lighter;
+    font-style: unset;
+    list-style: none;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+      Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 60%;
+    margin-top: -20px;
+}
+.quick{
+    color: rgb(88, 64, 17);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 75%;
+    margin-top: 2%;
+}
+.quicks{
+    font-size: 20px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    list-style: none;
+    margin-left: 66%;
+}
+.quicks li {
+    padding-bottom: 30PX;
+}
+.quicks li a{
+    color: wheat;
+}
+.dash8{
+    border: 1PX solid rgb(88, 64, 17);
+    width: 92%;
+    margin-bottom: 20px;
+}
+.theschoo{
+    color: salmon;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font: italic;
+    font-weight: lighter;
+    margin-left: 5%;
+    margin-top: -25%;
+   
+}
+.dash9{
+    border-bottom: 1px solid orange;
+    width: 25%;
+    margin-top: -30px;
+    margin-left: 5%; 
+}
+.thescho{
+    list-style: none;
+    margin-left: 30px;
+    margin-bottom: 4%; 
+}
+.opyright{
+    text-align: center;
+    font-size: 18px;
+    margin-top: -5%;
+    color: white;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.webservices{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.PC{
+    color: white;
+    font-size: 20PX;
+}
+.goldengreenglobalacademycom{
+    margin-left: 41%;
+}
+
+.application-form{
+    background-color: ghostwhite;
+}
+.first-sec{
+    background-image: linear-gradient(135deg, green 2%, wheat);
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -10px;
+}
+.first-sec .up{
+    margin-left: 350px;
+}
+.first-sec .up img{
+    margin-top: 30px;
+}
+.first-sec .up header{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+    margin-top: -115px;
+    margin-left: 75px;
+}
+.first-sec .up .down{
+    font-size: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: -50px;
+    margin-left: 130px;
+    margin-bottom: -5px;
+    color: wheat;
+}
+.second-sec{
+    background-color: ghostwhite;
+    overflow: hidden;
+    margin-left: -10px;
+    margin-right: -10px;
+}
+.second-sec .middle{
+    margin-left: 180px;
+}
+.second-sec .middle h1{
+    margin-left: 0px;
+    font-family: initial;
+    font-size: 30px;
+    color: black;
+}
+.second-sec .middle h2{
+    font-size: 20px;
+    width: 280px;
+    margin-top: -10px;
+    margin-left: 10px;
+    padding-left: 10px;
+}
+.second-sec .middle .first-form{
+    background-color: rgba(0, 0, 0, 0.342);
+    width: 130px;
+    border-radius: 20px;
+    margin-left: 25px;
+    margin-top: -10px;
+}
+.second-sec .middle .first-form select{
+    font-size: 15px;
+    font-weight: bold;
+    background-color: wheat;
+    color: green;
+    border: 0PX;
+    border-radius: 20px;
+    height: 25PX;
+    width: 130PX;   
+}
+.second-sec .middle .first-form .sections{
+    color: black;
+    font-weight: bold;
+}
+.second-sec .middle .select{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: green;
+    color: wheat;
+    width: 75px;
+    padding-left: 20px;
+    border-radius: 20px;
+    margin-top: -24px;
+    margin-left: 170px;
+}
+.second-sec .middle .box{
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    border-bottom: 2px solid black;
+    height: 60px;
+    width: 1000px;
+    margin-top: -64px;
+}
+.second-sec .middle .second-box{
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    border-bottom: 2px solid black;
+    height: 70px;
+    width: 1000px;
+    margin-top: 30px;
+}
+.second-sec .middle h3{
+    font-size: 21px;
+    width: 280px;
+    margin-top: -80px;
+    margin-left: 10px;
+    padding-left: 10px;
+    background-color: ghostwhite;
+}
+.second-sec .middle .second-form{
+    margin-top: -10px;
+    margin-left: 20px;
+}
+.second-sec .middle .second-form .font{
+    padding: 5px;
+}
+.second-sec .middle .load{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: green;
+    color: wheat;
+    width: 170px;
+    padding-left: 20px;
+    border-radius: 20px;
+    margin-top: -24px;
+    margin-left: 220px;
+}
+.second-sec .middle .third-box{
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    border-bottom: 2px solid black;
+    height: 400px;
+    width: 1000px;
+    margin-top: 50px;
+}
+.second-sec .middle  h4{
+    font-size: 25px;
+    width: 750px;
+    background-color: ghostwhite;
+    margin-top: -410px;
+    margin-left: 10px;
+    padding-left: 10px;
+}
+.second-sec .middle .main-table{
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    height: 350px;
+    width: 400px;
+    margin-top: -20px;
+    margin-left: 20PX;
+    border-spacing: 0px;
+}
+.second-sec .middle .main-table tr th{
+    text-align: center;
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    background-color: wheat;
+    color: green;
+}
+.second-sec .middle .main-table tr td{
+    border: 2px solid rgba(0, 0, 0, 0.363);
+    padding-left: 10px;
+}
+.second-sec .back{
+    font-size: 30px;
+    margin-left: 180px;
+}
+.third-section{
+    background-image: linear-gradient(135deg, green 2%, wheat);
+    overflow: hidden;
+    margin-right: -10px;
+    margin-left: -10px;
+    margin-bottom: -10px;
+}
+.third-section h5{
+    font-size: 22px;
+    margin-left: 600px;
+    width: 390px;
+    color: green;
+}
+.third-section ul{
+    margin-top: -50px;
+    margin-left: 140px;
+}
+.third-section ul li{
+    font-size: 18px;
+    list-style: none;
+    width: 400px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: ghostwhite;
+}
+.third-section ul .contact{
+    font-size: 25px;
+    color: rgb(7, 92, 7);
+}
+.third-section .number{
+    color: wheat;
+    font-weight: inherit;
+}
+.third-section .dash{
+    border: 1px solid rgba(0, 0, 0, 0.363);
+    width: 1000px;
+    margin-left: 180px;
+}
+.third-section .copyright{
+    margin-top: 5px;
+    margin-left: 180px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgb(1, 70, 1);
+}
+.third-section .copyright .c{
+    text-align: center;
+    border: 0.5px solid black;
+    border-radius: 15px;
+    background-color: rgba(0, 128, 0, 0);
+}
+
+@media (max-width:900px){
+    .f-s .free{
+        width: 100%;
+        float: none;
+    }
+    .firstsec{
+        width: 100%;
+        height: 250px;
+        float: none;
+    }
+    .sec .nav ul li {
+        margin-right: 150px;
+        width: 100%;
+        float: none;
+    }
+    .about .left p{
+        width: 100%;
+        float: none;
+    }
+    .about .left .right img{
+        width: 100%;
+        float: none;
+    }
+}

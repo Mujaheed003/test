@@ -1,0 +1,954 @@
+body{
+    background-color: ghostwhite;
+}
+#container{
+    width: 100%;
+    margin: auto;
+}
+header{
+    padding: 50px;
+}
+.logo{
+    margin-left: 170px;
+    margin-top: -5px;
+}
+.active a{
+    color: white;
+}
+.nav{
+    position: static; 
+    margin-top: -70px;
+}
+.nav ul{
+    margin-left: 300px;
+    margin-top: -7.5%;
+}
+.nav ul li{
+    float: left;
+    padding: 10px;
+    list-style: none;
+}
+
+a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: black;
+}
+.sec{
+   margin-top: -10px;
+    /* margin-top: 50px; */
+    background-image: url('../images/school.jpg');
+    height: 550px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 1;
+}
+.div{
+    width: 100%;
+}
+.wel{
+    font-size: 40px;
+    font-family: sans-serif;
+    text-align: center;
+    color: green;
+    margin-top: 0.3%;
+}
+button{
+    border: 20px;
+    font-size: 15px;
+    width: 100px;
+    height: 50px;
+    border-radius: 10%;
+    color: wheat;
+    /* background-color: rgb(138, 118, 7); */
+    background-color:  rgb(185, 158, 4);
+    cursor: pointer;
+}
+.btn{
+    /* border: 20px;
+    font-size: 15px; */
+    /* width: 100px;
+    height: 50px; */
+    /* border-radius: 10%; */
+    color: wheat;
+    background-color:rgb(88, 64, 17);
+    /* background-color: ghostwhite; */
+    /* cursor: pointer; */
+    margin-left: 10px;
+}
+.button{
+    margin-left: 550px;
+    margin-top: 170px;
+}
+
+.about{
+    background-color: wheat;
+    height: 900%;
+}
+h1{
+    color: rgb(185, 158, 4);
+    text-align: center;
+    font-size: 50px;
+    font-variant-caps: all-petite-caps;
+    
+}
+p{
+    color: rgba(0, 0, 0, 0.89);
+    font-size: 40px;
+}
+
+.left{
+    padding: 10px 25px;
+    width: 50%;
+    text-align: justify;
+}
+.right{
+    padding: 10px 30px;
+    margin-left: 750px;
+    margin-top: -400px;
+}
+.right img{
+    width: 500px;
+    border-radius: 5%;
+}
+.button2 {
+    font-size: 15px;
+    width: 80px;
+    height: 39px;
+    border-radius: 8%;
+    color: rgb(248, 245, 245);
+    background-color: rgb(59, 47, 47);
+    cursor: pointer;
+    margin-left: 250px;
+    margin-top: 50px;
+}
+
+h1.our{
+    text-align: center;
+    font-size: 85px;
+    color: black;
+}
+.we{
+    text-align: center;
+    margin-top: -50px;
+    font-size: 30px;
+}
+.door{
+    margin-top: -25px;
+    background-color: salmon;
+    height: 500px;
+}
+
+.card{
+    float: left;
+    height: 450px;
+    width: 290px;
+    background-color:rgb(185, 158, 4);
+    border-top-right-radius: 9%;
+    border-top-left-radius: 9%;
+    padding: 10px;
+    margin: 10px;
+    /* gap: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-flow: row wrap;
+    align-items: center; */
+}
+.staff{
+    /* border: 1px solid black; */
+    width: 300px;
+    height: 300px;
+    border-radius: 10%;
+    margin-right: 5px;
+}
+.staff img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10%;
+    margin-left: -5px;
+    margin-top: -5px;
+    background-color: white;
+}
+.titles{
+    margin-left: -320px;
+    margin-top: 200px;
+}
+.list{
+    margin-left: 280px;
+    margin-top: -180px;
+}
+.list li{
+    font-size: 16.9px;
+    padding: 10px;
+    list-style: none;
+}
+
+/* .studyarea{
+    margin-top: 50px;
+    height: 550px;
+}
+.arealist ul{
+   margin-top: -350px;
+   list-style: none;
+
+}
+.arealist ul li{
+    margin: 5px;
+    padding: 2px;
+    background-color:blue;
+    width: 100px;
+}
+.area{
+    width: 50%;
+    height: 100%;
+    background-image: url("../images/hall2.JPG");
+    background-repeat: no-repeat;
+}
+.study{
+    margin-left: 700px;
+    margin-top: -400px;
+    background-color: blueviolet;
+} */
+
+.studyarea{
+    background-color: gray;
+    height: 432.5px;
+}
+.area{
+    background-image: url('../images/hall2.JPG');
+    background-repeat: no-repeat;
+    height: 550px;
+    margin-top: 650px;
+}
+.arealist {
+    margin-top: -23.4%;
+    margin-left: -30px;
+}
+.arlist { 
+    list-style: none;
+    padding: 2px;
+}
+.arlist a{
+    font-weight: normal;
+    background-color: wheat;
+    color: black;
+}
+h3{
+    margin-top: -450px;
+    margin-left: 54%;
+    font-size: 75px;
+    color: rgb(16, 99, 16);
+}
+.area-of{
+    margin-top: -10px;
+    margin-left: 750px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 160px;
+    height: 35px;
+    color: wheat;
+    background-color: rgb(59, 47, 47);
+}
+
+.founderS{
+    margin-top: 50px; 
+}
+.discover{
+    width: 265px;
+    height: 700px;
+    border-right: 1px solid black;
+    height: 700px;
+    background-color: orange;
+}
+.dash1{
+    margin-top: 15px;
+    margin-left: 30px;
+    color: rgb(97, 94, 94);
+}
+.dash2{
+    margin-top: -50px;
+    margin-left: 30px;
+    color: rgb(97, 94, 94);
+}
+.appy{
+    text-align: center;
+    font-variant-caps: petite-caps;
+    font-size: 40px;
+    margin-top: 45px;
+    color: white;
+}
+.apply{
+    text-align: center;
+    font-variant-caps: petite-caps;
+    font-size: 25px;
+    margin-top: -40px;
+}
+.env{
+    border-bottom: 1px solid black;
+    width: 265px;
+    height: 350px;
+    background-color: rgb(68, 65, 65);
+}
+.bck{
+    background-image: url('../images/goog2.JPG');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 537px;
+    height: 700px;
+    margin-left: 366px;
+    margin-top:-93.8%;
+}
+.founder{
+    width: 903px;
+    height: 700px;
+    border-right: 1px solid black;
+    height: 700px;
+    margin-top: 11%;
+    margin-left: -100px;
+}
+.lan{
+    margin-top: -110PX;
+    font-size: 26px;
+    font-family: monospace;
+    margin-left: 375px;
+    width: 520px;
+    height: 100px;
+    background-color:rgba(139, 131, 131, 0.692);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.more{
+    margin-top: -55px;
+    margin-left: 400px;
+    font-size: 18px;
+}
+.fund{
+    text-align: center;
+    margin-top: -55.5%;
+    width: 265px;
+    height: 700px;
+    border-right: 1px solid black;
+    height: 700px;
+    background-color: rgb(202, 164, 94);
+    margin-left: 804px;
+}
+.need{
+    color: white;
+    font-size: 40px;
+}
+.nee{
+    font-size: 25px;
+    margin-top: -30px;
+}
+.dash3{
+    margin-top: 45x;
+    margin-left: -5px;
+    color: rgb(97, 94, 94);
+}
+.dash4{
+    margin-top: -50px;
+    margin-left: -5px;
+    color: rgb(97, 94, 94);
+}
+/* .dash3{
+    border-top: 1px solid black;
+    margin-top: -106px;
+    width: 150px;
+    margin-left: 800px;
+} */
+.env2{
+    border-top: 1px solid black;
+    width: 265px;
+    height: 350px;
+    margin-left: -1px;
+    margin-top: 15.4%;
+}
+.wat{
+    width: 265px;
+    height: 700px;
+    background-color:rgb(185, 158, 4);
+    margin-left: 1070px;
+    margin-top: -52.5%;
+    text-align: center;
+}
+.click{
+    border-bottom: 1px solid black;
+    width: 265px;
+    height: 350px;
+}
+.wort{
+    margin-top: -20px;
+    color: white;
+    font-size: 40px;
+}
+.foll{
+    margin-top: -30px;
+    font-size: 18px;
+}
+.dash5{
+    margin-top: 35px;
+    margin-left: -5px;
+    color: rgb(97, 94, 94);
+}
+.dash6{
+    margin-top: -30px;
+    margin-left: -5px;
+    color: rgb(97, 94, 94);
+}
+
+/* .update{
+    background-color: blue;
+} */
+.read{
+    text-align: center;
+    font-size: 30px;
+    color: green;
+    margin-top: -40px;
+}
+.news{
+    /* background-image: url(../images/GT.jpg);
+    height: 1000px;
+    width: 100%; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 100px;
+}
+.top{
+    font-size: 25px;
+    color: red;
+    margin-left: 500px;
+    font-style: italic;
+    font-family: inherit;
+}
+.dis{
+    font-size: 25px;
+    color: black;
+    margin-top: -24px;
+    margin-left: 550px;
+    text-align: center;
+    font-style: italic;
+    font-family: inherit;
+    background-color: wheat;
+    width: 400px;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.gt{
+    margin-top: -15px;
+}
+.suc{
+    width: 1050px;
+    font-size: 60px;
+    text-align: justify;
+    margin-top: -30px;
+}
+.readm{
+    border-radius: 0px;
+    font-size: 30px;
+    height: 90px;
+    width: 300px;
+    background-color:green;
+    color: white;
+    margin-top: -80px;
+    cursor: pointer;
+}
+
+.feauture{
+    background-color: rgba(245, 222, 179, 0.692);
+}
+.hall{
+    margin-bottom: -32.8%;
+}
+.squre{
+    height: 476px;
+    width: 6px;
+    background-color:rgb(185, 158, 4);
+    margin-top: -36.3%;
+    margin-left: 39.2%;
+}
+
+.hall3{
+    margin-top: -18px;
+    height: 110%;
+    width: 50%;
+    margin-left: 39.5%;
+}
+.doyou{
+    border: 2px solid black;
+    height: 390px;
+    width: 390px;
+    background-color: white;
+    text-align: center;
+    border-radius: 390px;
+    margin-left: 70%;
+    margin-top: -27%;
+    text-shadow:  2px 15px  #0505058e;
+    /* text-shadow: goldenrod; */
+}
+.cirle{
+    border: 2px solid black;
+    height: 390px;
+    width: 390px;
+    background-color: white;
+    border-radius: 390px;
+    margin-left: 66%;
+    margin-top: -35.5%;
+}
+.seccc{
+    margin-top: -15%;
+    margin-left: -3px;
+}
+.gooo{
+    margin-left: -0.4%;
+    background-color:rgba(202, 164, 94, 0.815);
+}
+.cirle2{
+    border: 2px solid black;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    border-radius: 200px;
+    margin-left: 83%;
+    margin-top: -39%;
+}
+.cirle3{
+    border: 2px solid black;
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    border-radius: 200px;
+    margin-left: 80%;
+    margin-top: -12%;
+}
+.cirle4{
+    border: 2px solid black;
+    height: 270px;
+    width: 270px;
+    background-color: white;
+    border-radius: 270px;
+    margin-left: 66%;
+    margin-top: -0.7%;
+}
+.cirle5{
+    border: 2px solid black;
+    height: 270px;
+    width: 270px;
+    background-color: white;
+    border-radius: 270px;
+    margin-left: 69%;
+    margin-top: -21%;
+}
+.squre2{
+    margin-top: -36.1%;
+    margin-left: 49%;
+    height: 476.5px;
+    width: 450px;
+    background-color: green;
+}
+.offer{
+    margin-top: -67%;
+    font-size: 35px;
+    margin-left: 20%;
+    color:rgb(88, 64, 17);
+}
+.conducive{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: 20px;
+    list-style-type: katakana;
+    color: black;
+    margin-left: 20%;
+    margin-top: -30px;
+}
+.incl{
+    margin-top: -1%;
+    font-size: 30px;
+    margin-left: 20%;
+    color:rgb(88, 64, 17);
+}
+.impro{
+    font-weight: bold;
+    font-style: italic;
+    list-style-type: square;
+    color: black;
+    margin-left: 19.5%;
+    margin-top: -30px;
+}
+.whats{
+    font-variant-caps: petite-caps;
+    font-size: 37px;
+    text-align: center;
+    margin-left: 75%;
+    margin-top: 12%;
+}
+.ofthe{
+    font-size: 45px;
+    margin-left: 58.7%;
+    margin-top: -10px;
+    text-align: center;
+}
+.moral{
+    font-size: 18.5px;
+    font-weight: bold;
+    margin-left: 73%;
+    margin-top: -35px;
+}
+.pre{
+    font-size: 53px;
+    margin-top: -60%;
+    font-weight: bold;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.055);
+    margin-left: 70%;
+}
+.whatss{
+    font-variant-caps: petite-caps;
+    font-size: 37px;
+    text-align: center;
+    margin-left: 75%;
+    margin-top: 9%;
+    color: rgba(0, 0, 0, 0.219);
+}
+.mana{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    background-color:rgba(139, 131, 131, 0.952);
+    background-attachment: fixed;
+    margin-left: 2.5%;
+    margin-top: 20.7%;
+    width: 40%;
+}
+.nonn{
+    font-size: 16px;
+    width: 37%;
+    margin-top: -2.5%;
+    margin-left: 1.2%;
+}
+.secur{
+    font-size: 80px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: -12%;
+    margin-left: 39.8%;
+    color: white;
+}
+.zainab{
+    font-size: 25px;
+    text-align: center;
+    color: white;
+    margin-left: -10.5%;
+    margin-top: -6.8%;
+}
+.girl{
+    font-weight: bold;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: -10%;
+    margin-left: 51.5%;
+    color: green;
+}
+.shewas{
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin-left: 20%;
+    margin-top: -3%;
+    color: red;
+}
+.GGA{
+    font-size: 12PX;
+    margin-top: 34px;
+    margin-left: 84%;
+    color: black;
+}
+
+.Newsletter{
+    height: 480px;
+    margin-top: 50px;
+    background-color: wheat;
+}
+.Newsletter h2{
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: green;
+}
+.Newsletter .range{
+    font-size: 23px;
+    text-align: center;
+    margin-left: 20px;
+    width: 500px;
+}
+.Newsletter .dash7{
+    border: solid black;
+    width: 150px;
+    margin-left: 15%;
+}
+.Newsletter form{
+    margin-top: 0.5%;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    width: 40%;
+}
+.Newsletter form input{
+    padding-bottom: 15px;
+    width: 90%;
+}
+.Newsletter form .font{
+    padding-top: 15px;
+    padding-left: 20px;
+}
+.Newsletter form .sign{
+    margin-top: -200px;
+    font-size: 20PX;
+    width: 95%;
+    height: 50px;
+    border: 0px;
+    border-radius: 50px;
+    background-color:  green;
+    color: white;
+    cursor: pointer;
+}
+.Newsletter .preparing{
+    font-size: 55px;
+    margin-top: -23%;
+    width: 23%;
+    margin-left: 42%;
+}
+.Newsletter .get{
+    color: white;
+    width: 10%;
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-top: -20%;
+    margin-left: 78%;
+    text-align: center;
+}
+.Newsletter .squre4{
+    width: 400px;
+    height: 250px;
+    background-color:rgb(88, 64, 17);
+    margin-top: -21%;
+    margin-left: 68%;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+}
+.foot{
+    background-color: rgba(0, 128, 0, 0.945);
+}
+footer{
+    overflow: hidden;
+}
+.ggga{
+    color: rgb(202, 164, 94);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 30px;
+}
+.theschool{
+    color: wheat;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.IMG_9307{
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.IMG_9307 img{
+    padding: 20px;
+}
+.squre5{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 40px;
+    margin-top: -62px;
+    border: 30% solid black;
+}
+.squre6{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 115px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre7{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 187px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre8{
+    height: 50px;
+    width: 60px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 262px;
+    margin-top: -52px;
+    border: 30% solid black;
+}
+.connf{
+    color:  black;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 15%;
+    margin-left: 50p;
+}
+.offsa{
+    color: black;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+    margin-top: -30px;
+} 
+.number{
+
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.info{
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.oursection{
+    color: orange;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 65%;
+    margin-top: -36%;
+}
+.oursect{
+    color: ghostwhite;
+    font-size: 20px;
+    font-weight: lighter;
+    font-style: unset;
+    list-style: none;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+      Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 60%;
+    margin-top: -20px;
+}
+.quick{
+    color: rgb(88, 64, 17);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 75%;
+    margin-top: 2%;
+}
+.quicks{
+    font-size: 20px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    list-style: none;
+    margin-left: 66%;
+}
+.quicks li {
+    padding-bottom: 30PX;
+}
+.quicks li a{
+    color: wheat;
+}
+.dash8{
+    border: 1PX solid rgb(88, 64, 17);
+    width: 92%;
+    margin-bottom: 20px;
+}
+.theschoo{
+    color: salmon;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font: italic;
+    font-weight: lighter;
+    margin-left: 5%;
+    margin-top: -25%;
+   
+}
+.dash9{
+    border-bottom: 1px solid orange;
+    width: 25%;
+    margin-top: -30px;
+    margin-left: 5%; 
+}
+.thescho{
+    list-style: none;
+    margin-left: 30px;
+    margin-bottom: 4%; 
+}
+.opyright{
+    text-align: center;
+    font-size: 18px;
+    margin-top: -5%;
+    color: white;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.webservices{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.PC{
+    color: white;
+    font-size: 20PX;
+}
+.goldengreenglobalacademycom{
+    margin-left: 41%;
+}
+
+/* @media (max-width:900px){
+    .sec{
+        width: 100%;
+        float: none;
+    }
+    .logo{
+        margin-left: -40px;
+    }
+    .sec .nav ul li {
+        margin-right: 150px;
+        width: 100%;
+        float: none;
+    }
+    .about .left p{
+        width: 100%;
+        float: none;
+    }
+    .about .left .right img{
+        width: 100%;
+        float: none;
+    }
+} */
+
+
+
+
+
+
+
+
+

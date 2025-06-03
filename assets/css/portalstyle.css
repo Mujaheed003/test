@@ -1,0 +1,180 @@
+body{
+    background-image: url(../images/bg4.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.date{
+    float: right;
+    margin-right: 50px;
+    margin-top: -20px;
+}
+.logo{
+    margin-left: 43%;
+    margin-top: 80px;
+}
+header{
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+ul{
+    text-align: center;
+    text-emphasis: none;
+    margin-top: 28px;
+}
+ul li{
+    list-style: none;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.down{
+    width: 450px;
+    height: 180px;
+    margin-left: 35%;
+    margin-bottom: -13px;
+    border-top-right-radius: 500px;
+    border-top-left-radius: 500px;
+}
+
+#Signup-page{
+    background-color:  rgb(185, 158, 4);
+    background-image: none;
+}
+.Sign{
+    background-color:  rgb(185, 158, 4);
+    width: 600px;
+    border: 3px solid white;
+    margin-top: 20px;
+    margin-left: 350px;
+}
+.Sign a button{
+    margin-top: 5px;
+    margin-left: 5px;
+    background-color: rgb(185, 158, 4);
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+.Sign .heading{
+    margin-top: -20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.Sign .logo{
+    float: right;
+    margin-top: -25px;
+}
+.Sign form{
+    background-color: rgb(185, 158, 4);
+    border: 3px solid white;
+    margin: 20px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 50px;
+    padding-top: 40px;
+}
+.Sign form img{
+    padding-bottom: 20px;
+}
+.Sign .form{
+    margin-top: -402px;
+    margin-left: 40px;
+}
+.Sign form input{
+    padding: 10px;
+    width: 350px;
+    color: black;
+}
+.Sign form button{
+    text-transform: uppercase;
+    font-family: cursive;
+    font-weight: bolder;
+    font-size: 20px;
+    width: 130px;
+    height: 60px;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+#Login-page{
+    background-color: rgb(88, 64, 17);
+    background-image: none;
+}
+.Log{
+    background-color:  rgb(88, 64, 17);
+    width: 600px;
+    border: 3px solid white;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-left: 350px;
+}
+.Log .logo{
+    margin-top: 4px;
+    margin-left: 2px;
+}
+.Log .heading{
+    margin-top: -28px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: white;
+}
+.Log a button{
+    margin-top: -22px;
+    float: right;
+    margin-right: 5px;
+    background-color:  rgb(88, 64, 17);
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.Log form{
+    background-color: rgb(88, 64, 17);
+    border: 3px solid white;
+    border-radius: 10px;
+    margin: 20px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 50px;
+    padding-top: 40px;
+}
+.Log form .form{
+    margin-left: 40px;
+}
+.Log form input{
+    padding: 10px;
+    width: 350px;
+    color: black;
+    border: none;
+    border-radius: 10px;
+}
+.Log form .form .images{
+    margin-top: -25px;
+    margin-left: 330px;
+}
+.Log form .form .image{
+    margin-top: -25px;
+    margin-left: 350px;
+}
+.Log form button{
+    text-transform: uppercase;
+    font-family: cursive;
+    font-weight: bolder;
+    font-size: 20px;
+    width: 130px;
+    height: 60px;
+    border: 3px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 240px;
+}

@@ -1,0 +1,584 @@
+body{
+    background-color: ghostwhite;
+}
+header{
+    padding: 50px;
+}
+.logo{
+    margin-left: 150px;
+    margin-top: -30px;
+}
+.nav{
+    position: static; 
+    margin-top: -70px;
+}
+.nav ul{
+    margin-left: 280px;
+    margin-top: -8.5%;
+}
+.nav ul li{
+    float: left;
+    padding: 10px;
+    list-style: none;
+}
+
+a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: black;
+}
+.active a{
+    color: white;
+}
+.firstsec{
+    background-image: linear-gradient(135deg, orange 5%, gray);
+}
+.sec{
+    margin-top: -10px;
+    /* margin-top: 50px; */
+    background-image: url('../images/drama2\ club.jfif');
+    height: 550px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 1;
+}
+.overlay{
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.div{
+    width: 100%;
+}
+.wel{
+    font-size: 100px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    text-align: center;
+    color:rgb(185, 158, 4);
+    margin-top: 20%;
+}
+
+h1{
+    color: rgb(88, 64, 17);
+    font-family: cursive;
+    font-size: 35px;
+    margin-left: 100px;
+}
+
+.f-s .right .card{
+    float: left;
+    height: 230px;
+    width: 180px;
+    background-color: rgb(202, 164, 94);
+    border-top-right-radius: 9%;
+    border-bottom-left-radius: 9%;
+    padding: 10px;
+    margin: 10px;
+}
+.f-s .right .card .cardbody .Sport{
+    border: 1px solid black;
+    width: 180px;
+    height: 180px;
+    border-radius: 10%;
+    /* margin-right: 10px; */
+}
+.f-s .right .card .cardbody .Sport img{
+    border: 5px solid rgb(202, 164, 94);
+    width: 105%;
+    height: 105%;
+    border-top-right-radius: 10%;
+    border-bottom-left-radius: 10%;
+    margin-left: -10px;
+    margin-top: -12px;
+    background-color: white;
+}
+.f-s .right .card .cardbody .down{
+    margin-top: 200px;
+    text-align: center;
+}
+.f-s .right .card .cardbody p{
+    margin-top: -190px;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+}
+.f-s .right .card .cardbody .dash{
+    margin-top: -20px;
+    margin-left: 75px;
+    border: 10px solid rgb(88, 64, 17);
+    width: 10px;
+}
+.f-s .right .card .cardbody .ok{
+    margin-top: -20px;
+    margin-left: 80px;
+    color: white;
+}
+.SECTION{
+    background-color: green;
+    font-size: 18px;
+    text-align: center;
+}
+.SECTION h2{
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    margin-left: 30%;
+}
+
+
+.s-s .first{
+    margin-left: 10%;
+}
+.s-s .first .left .left-right{
+    margin-top: -30%;
+    margin-left: 40%;
+}
+.s-s .first .left .left-right h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .first .left .left-right p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+.s-s .first .right{
+    margin-top: 20%;
+    margin-left: 42%;
+}
+.s-s .first .right .right-left{
+    margin-left: -71%;
+    margin-top: -55%;
+}
+.s-s .first .right .right-left h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .first .right .right-left p{
+    font-size: 44px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+
+.s-s .second{
+    margin-top: 20%;
+    margin-left: 10%;
+}
+.s-s .second .left .left-right{
+    margin-top: -30%;
+    margin-left: 40%;
+}
+.s-s .second .left .left-right h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .second .left .left-right p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+.s-s .second .right{
+    margin-top: 20%;
+    margin-left: 42%;
+}
+.s-s .second .right .right-left{
+    margin-left: -71%;
+    margin-top: -55%;
+}
+.s-s .second .right .right-left h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .second .right .right-left p{
+    font-size: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+
+.s-s .third{
+    margin-top: 20%;
+    margin-left: 10%;
+}
+.s-s .third .left .left-right{
+    margin-top: -26%;
+    margin-left: 40%;
+}
+.s-s .third .left .left-right h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .third .left .left-right p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+.s-s .third .right{
+    margin-top: 17%;
+    margin-left: 42%;
+}
+.s-s .third .right .right-left{
+    margin-left: -71%;
+    margin-top: -55%;
+}
+.s-s .third .right .right-left h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .third .right .right-left p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+
+.s-s .forth{
+    margin-top: 20%;
+    margin-left: 10%;
+}
+.s-s .forth .left .left-right{
+    margin-top: -30%;
+    margin-left: 40%;
+}
+.s-s .forth .left .left-right h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .forth .left .left-right p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+.s-s .forth .right{
+    margin-top: 20%;
+    margin-left: 42%;
+}
+.s-s .forth .right .right-left{
+    margin-left: -71%;
+    margin-top: -55%;
+}
+.s-s .forth .right .right-left h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .forth .right .right-left p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+
+.s-s .fifth{
+    margin-top: 20%;
+    margin-left: 10%;
+}
+.s-s .fifth .left .left-right{
+    margin-top: -30%;
+    margin-left: 40%;
+}
+.s-s .fifth .left .left-right h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .fifth .left .left-right p{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+.s-s .fifth .right{
+    margin-top: 29%;
+    margin-left: 42%;
+}
+.s-s .fifth .right img{
+    margin-top: -15%;
+}
+.s-s .fifth .right .right-left{
+    margin-left: -71%;
+    margin-top: -40%;
+}
+.s-s .fifth .right .right-left h3{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(185, 158, 4);
+}
+.s-s .fifth .right .right-left p{
+    font-size: 31px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: -40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.Newsletter{
+    height: 550px;
+    margin-top: 200px;
+    background-color: wheat;
+}
+.Newsletter h2{
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 20px;
+    color: green;
+}
+.Newsletter .range{
+    font-size: 23px;
+    text-align: center;
+    margin-left: 20px;
+    width: 500px;
+}
+.Newsletter .dash7{
+    border: solid black;
+    width: 150px;
+    margin-left: 15%;
+}
+.Newsletter form{
+    margin-top: 0.5%;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-bottom: 30px;
+    width: 40%;
+}
+.Newsletter form input{
+    padding-bottom: 15px;
+    width: 90%;
+}
+.Newsletter form .font{
+    padding-top: 15px;
+    padding-left: 20px;
+}
+.Newsletter form button{
+    font-size: 20PX;
+    width: 95%;
+    height: 50px;
+    border: 0px;
+    border-radius: 50px;
+    background-color:  green;
+    color: white;
+    cursor: pointer;
+}
+.Newsletter .intellectual{
+    font-size: 55px;
+    margin-top: -33%;
+    width: 10%;
+    margin-left: 48%;
+}
+.Newsletter .get{
+    color: white;
+    width: 10%;
+    font-size: 40px;
+    margin-top: -30%;
+    margin-left: 80%;
+    text-align: center;
+}
+.Newsletter .squre4{
+    width: 400px;
+    height: 400px;
+    background-color:rgb(88, 64, 17);
+    margin-top: -20%;
+    margin-left: 68%;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+}
+.foot{
+    background-color: rgba(0, 128, 0, 0.945);
+}
+footer{
+    overflow: hidden;
+}
+.ggga{
+    color: rgb(202, 164, 94);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 30px;
+}
+.theschool{
+    color: wheat;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.IMG_9307{
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.IMG_9307 img{
+    padding: 20px;
+}
+.squre5{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 40px;
+    margin-top: -62px;
+    border: 30% solid black;
+}
+.squre6{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 115px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre7{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 187px;
+    margin-top: -50px;
+    border: 30% solid black;
+}
+.squre8{
+    height: 50px;
+    width: 60px;
+    border-radius: 10px;
+    background-color:rgb(88, 64, 17);
+    margin-left: 262px;
+    margin-top: -52px;
+    border: 30% solid black;
+}
+.connf{
+    color:  black;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 15%;
+    margin-left: 50p;
+}
+.offsa{
+    color: black;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+    margin-top: -30px;
+} 
+.number{
+
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.info{
+    color: orange;
+    font-size: 20px;
+    width: 33%;
+    margin-left: 30px;
+}
+.oursection{
+    color: orange;
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 65%;
+    margin-top: -36%;
+}
+.oursect{
+    color: ghostwhite;
+    font-size: 20px;
+    font-weight: lighter;
+    font-style: unset;
+    list-style: none;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+      Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 60%;
+    margin-top: -20px;
+}
+.quick{
+    color: rgb(88, 64, 17);
+    font-size: 40px;
+    font-weight: lighter;
+    font-family: serif;
+    margin-left: 75%;
+    margin-top: 2%;
+}
+.quicks{
+    font-size: 20px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    list-style: none;
+    margin-left: 66%;
+}
+.quicks li {
+    padding-bottom: 30PX;
+}
+.quicks li a{
+    color: wheat;
+}
+.dash8{
+    border: 1PX solid rgb(88, 64, 17);
+    width: 92%;
+    margin-bottom: 20px;
+}
+.theschoo{
+    color: salmon;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font: italic;
+    font-weight: lighter;
+    margin-left: 5%;
+    margin-top: -25%;
+   
+}
+.dash9{
+    border-bottom: 1px solid orange;
+    width: 25%;
+    margin-top: -30px;
+    margin-left: 5%; 
+}
+.thescho{
+    list-style: none;
+    margin-left: 30px;
+    margin-bottom: 4%; 
+}
+.opyright{
+    text-align: center;
+    font-size: 18px;
+    margin-top: -5%;
+    color: white;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.webservices{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: lighter;
+    font-family: system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.PC{
+    color: white;
+    font-size: 20PX;
+}
+.goldengreenglobalacademycom{
+    margin-left: 41%;
+}
